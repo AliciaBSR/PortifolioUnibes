@@ -1,0 +1,89 @@
+body {
+    background-color:cadetblue;
+    margin: 0;
+}
+
+#menu {
+    background-color: #378086;
+    width: 350px;
+    height: 1500px;
+    text-align: center;
+    box-shadow: 6px 6px 6px rgba(0, 0, 0, 0.4);
+    margin-top: -30px;
+}
+
+.logo {
+    margin-top: 40px;
+    width: 220px;
+    border-radius: 50%;
+    border: 3px solid whitesmoke;
+    box-shadow: 6px 6px 6px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #93C3C5;
+    text-shadow: 6px 6px 6px rgba(0, 0, 0, 0.7);
+    font-family: "Luxurious Script", cursive;
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: rgb(147, 195, 197);
+    text-shadow: 6px 6px 6px rgba(0, 0, 0, 0.7);
+    font-family: "Luxurious Script", cursive;
+}
+
+.links1 {
+    color: rgb(247, 245, 228);
+    text-decoration: none;
+    font-size: 1.8rem;
+    font-family: "Pinyon Script";
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 0;
+    transition: all 0.7s ease;
+    text-shadow: 6px 6px 6px rgba(0, 0, 0, 0.4);
+}
+
+.links1:hover {
+    color: rgb(2, 42, 44);
+    background-color: cadetblue;
+    font-size: 2.1rem;
+    font-weight: 1.0rem;
+}
+
+header {
+    float: left;
+
+}.habilidades{
+    display: block;
+margin-left: auto;
+margin-right: auto;
+margin-top: 20px;
+width: 600px;
+transition: width 0.8s;
+}
+
+.habilidades:hover{
+    width: 250
+    ;
+}
+
+.links2{
+background-color: #93C3C5;
+margin: 0.6rem;
+margin-top: 1 rem;
+margin-right: 1 rem;
+margin-left: 23rem;
+padding:1 rem;
+border-radius:1 rem;
+box-shadow: 6px 6px 6px;
+display: flex;
+justify-content: space-evenly;
+}
+
+links a{
+    text-decoration: none;
+    
+}
